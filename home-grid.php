@@ -20,7 +20,7 @@
         =======================================-->
 
         <!-- WEBPAGE TITLE -->
-        <title>Grid Home - Greeny</title>
+        <title>E-commerce</title>
 
         <!--=====================================
                     CSS LINK PART START

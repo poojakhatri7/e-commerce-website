@@ -3,12 +3,11 @@
 <meta http-equiv="content-type" content="text/html;charset=UTF-8" />
 <head>
         
-        
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
   
-        <title>Standard Home - Demo</title>
+        <title> E-commerce website</title>
 
         <!--=====================================
                     CSS LINK PART START
@@ -39,7 +38,7 @@
         <a class="backtop fas fa-arrow-up" href="#"></a>
 
         <div class="header-top alert fade show">
-            <p>20% Discount All New Customers <a href='register.php'>get register</a></p>
+            <p>20% Discount All New Customers <a href='register'>get register</a></p>
             <button data-bs-dismiss="alert"><i class="fas fa-times"></i></button>
         </div>
 
@@ -48,7 +47,7 @@
       
         
        
-        <!--<aside class="category-sidebar">-->
+        <!-- <aside class="category-sidebar">-->
         <!--    <div class="category-header">-->
         <!--        <h4 class="category-title">-->
         <!--            <i class="fas fa-align-left"></i>-->
@@ -193,7 +192,7 @@
         <!--    <div class="category-footer">-->
         <!--        <p>All Rights Reserved by <a href="#">Mironcoder</a></p>-->
         <!--    </div>-->
-        <!--</aside>-->
+        <!--</aside> -->
        
          <?php include 'category-sidebar.php'; ?>
         

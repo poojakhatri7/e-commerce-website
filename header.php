@@ -1,4 +1,5 @@
 
+
         <div class="header-top">
             <div class="container">
                 <div class="row">
@@ -29,9 +30,9 @@
                     <!--</div>-->
                     <div class="col-md-7 col-lg-4">
                         <ul class="header-top-list">
-                            <li><a href='offer.php'>offers</a></li>
+                            <li><a href='offer'>offers</a></li>
                             <!--<li><a href='faq.php'>need help</a></li>-->
-                            <li><a href='contact.php'>contact us</a></li>
+                            <li><a href='contact'>contact us</a></li>
                         </ul>
                     </div>
                 </div>
@@ -47,7 +48,7 @@
                         <button class="header-src"><i class="fas fa-search"></i></button>
                     </div>
 
-                    <a class='header-logo' href='index.php'>
+                    <a class='header-logo' href='index'>
                         <img src="images/demo-logo-2.png" alt="logo">
                     </a>
                     <!--<a class='header-widget' href='login.php' title='My Account'>-->
@@ -86,14 +87,13 @@
                         <div class="navbar-content">
                             <ul class="navbar-list">
                                 <li class="navbar-item dropdown">
-                                    <a class="navbar-link dropdown-arrow" href="#">home</a>
-                                    <ul class="dropdown-position-list">
-                                        <!--<li><a href='home-grid.php'>Home grid</a></li>-->
-                                        <!--<li><a href='index.php'>Home index</a></li>-->
-                                        <!--<li><a href='home-classic.php'>Home classic</a></li>-->
-                                        <li><a href='home-standard.php'>Home standard</a></li>
-                                        <!--<li><a href='home-category.php'>Home category</a></li>-->
-                                    </ul>
+                                    <a class="navbar-link " href="index">home</a>
+                                </li>
+                                 <li class="navbar-item dropdown">
+                                    <a class="navbar-link " href="about">About</a>
+                                </li>
+                                  <li class="navbar-item dropdown">
+                                    <a class="navbar-link " href="contact">Contact</a>
                                 </li>
                                 <li class="navbar-item dropdown-megamenu">
                                     <a class="navbar-link dropdown-arrow" href="#">shop</a>
@@ -279,14 +279,14 @@
                                     </div>
                                 </li>
                                 <li class="navbar-item dropdown">
-                                    <a class="navbar-link dropdown-arrow" href="#">pages</a>
+                                    <a class="navbar-link dropdown-arrow" href="#">Profile</a>
                                     <ul class="dropdown-position-list">
                                         <!--<li><a href='faq.php'>faqs</a></li>-->
                                         <!--<li><a href='offer.php'>offers</a></li>-->
-                                        <li><a href='profile.php'>my profile</a></li>
+                                        <li><a href='profile'>my profile</a></li>
                                         <!--<li><a href='wallet.php'>my wallet</a></li>-->
-                                        <li><a href='about.php'>about us</a></li>
-                                        <li><a href='contact.php'>contact us</a></li>
+                                        <li><a href="#"> Orders</a></li>
+                                        <li><a href="#">Saved Address</a></li>
                                         <!--<li><a href='privacy.php'>privacy policy</a></li>-->
                                         <!--<li><a href='coming-soon.php'>coming soon</a></li>-->
                                         <!--<li><a href='blank-page.php'>blank page</a></li>-->
@@ -295,13 +295,13 @@
                                     </ul>
                                 </li>
                                 <li class="navbar-item dropdown">
-                                    <a class="navbar-link dropdown-arrow" href="#">authentic</a>
-                                    <ul class="dropdown-position-list">
-                                        <li><a href='login.php'>login</a></li>
+                                    <a class="navbar-link " href="login">Login</a>
+                                    <!-- <ul class="dropdown-position-list"> -->
+                                        <!-- <li><a href='login.php'>login</a></li> -->
                                         <!--<li><a href='register.php'>register</a></li>-->
                                         <!--<li><a href='reset-password.php'>reset password</a></li>-->
                                         <!--<li><a href='change-password.php'>change password</a></li>-->
-                                    </ul>
+                                    <!-- </ul> -->
                                 </li>
                                 <!--<li class="navbar-item dropdown">-->
                                 <!--    <a class="navbar-link dropdown-arrow" href="#">blogs</a>-->

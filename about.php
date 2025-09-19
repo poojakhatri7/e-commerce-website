@@ -9,7 +9,7 @@
       
 
         <!-- WEBPAGE TITLE -->
-        <title>Demo - About Us</title>
+        <title>About Us</title>
 
         <!--=====================================
                     CSS LINK PART START
@@ -207,10 +207,7 @@
         <section class="inner-section single-banner" style="background: url(images/single-banner.jpg) no-repeat center;">
             <div class="container">
                 <h2>about our company</h2>
-                <ol class="breadcrumb">
-                    <li class="breadcrumb-item"><a href='index.php'>Home</a></li>
-                    <li class="breadcrumb-item active" aria-current="page">about</li>
-                </ol>
+        
             </div>
         </section>
         <!--=====================================
