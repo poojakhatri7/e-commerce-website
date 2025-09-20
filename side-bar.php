@@ -35,14 +35,13 @@
                 </div>
                 <ul class="nav-list">
                     <li>
-                        <a class="nav-link dropdown-link" href="#"><i class="icofont-home"></i>Home</a>
-                        <ul class="dropdown-list">
-                            <li><a href='home-grid.php'>Home grid</a></li>
-                            <li><a href='index.php'>Home index</a></li>
-                            <li><a href='home-classic.php'>Home classic</a></li>
-                            <li><a href='home-standard.php'>Home standard</a></li>
-                            <li><a href='home-category.php'>Home category</a></li>
-                        </ul>
+                        <a class="nav-link " href="index"><i class="icofont-home"></i>Home</a>
+                    </li>
+                     <li>
+                        <a class="nav-link " href="index"><i class="fa fa-info-circle"></i>About</a>
+                    </li>
+                       <li>
+                        <a class="nav-link " href="index"><i class="icofont-contacts"></i>Contact</a>
                     </li>
                     <li>
                         <a class="nav-link dropdown-link" href="#"><i class="icofont-food-cart"></i>shop</a>
@@ -64,19 +63,19 @@
                         </ul>
                     </li>
                     <li>
-                        <a class="nav-link dropdown-link" href="#"><i class="icofont-bag-alt"></i>my account</a>
+                        <a class="nav-link dropdown-link" href="#"><i class="icofont-bag-alt"></i>Profile</a>
                         <ul class="dropdown-list">
-                            <li><a href='profile.php'>profile</a></li>
-                            <li><a href='wallet.php'>wallet</a></li>
-                            <li><a href='wishlist.php'>wishlist</a></li>
-                            <li><a href='compare.php'>compare</a></li>
+                            <li><a href='profile.php'> my profile</a></li>
+                            <li><a href='wallet.php'>orders</a></li>
+                            <li><a href='wishlist.php'>saved address</a></li>
+                            <!-- <li><a href='compare.php'>compare</a></li>
                             <li><a href='checkout.php'>checkout</a></li>
                             <li><a href='orderlist.php'>order history</a></li>
                             <li><a href='invoice.php'>order invoice</a></li>
-                            <li><a href='email-template.php'>email template</a></li>
+                            <li><a href='email-template.php'>email template</a></li> -->
                         </ul>
                     </li>
-                    <li>
+                    <!-- <li>
                         <a class="nav-link dropdown-link" href="#"><i class="icofont-lock"></i>authentication</a>
                         <ul class="dropdown-list">
                             <li><a href='login.php'>login</a></li>
@@ -84,8 +83,8 @@
                             <li><a href='reset-password.php'>reset password</a></li>
                             <li><a href='change-password.php'>change password</a></li>
                         </ul>
-                    </li>
-                    <li>
+                    </li> -->
+                    <!-- <li>
                         <a class="nav-link dropdown-link" href="#"><i class="icofont-book-alt"></i>blogs</a>
                         <ul class="dropdown-list">
                             <li><a href='blog-grid.php'>blog grid</a></li>
@@ -93,15 +92,18 @@
                             <li><a href='blog-details.php'>blog details</a></li>
                             <li><a href='blog-author.php'>blog author</a></li>
                         </ul>
-                    </li>
-                    <li><a class='nav-link' href='offer.php'><i class="icofont-sale-discount"></i>offers</a></li>
+                    </li> -->
+                    <!-- <li><a class='nav-link' href='offer.php'><i class="icofont-sale-discount"></i>offers</a></li>
                     <li><a class='nav-link' href='about.php'><i class="icofont-info-circle"></i>about us</a></li>
                     <li><a class='nav-link' href='faq.php'><i class="icofont-support-faq"></i>need help</a></li>
                     <li><a class='nav-link' href='contact.php'><i class="icofont-contacts"></i>contact us</a></li>
                     <li><a class='nav-link' href='privacy.php'><i class="icofont-warning"></i>privacy policy</a></li>
                     <li><a class='nav-link' href='coming-soon.php'><i class="icofont-options"></i>coming soon</a></li>
                     <li><a class='nav-link' href='error.php'><i class="icofont-ui-block"></i>404 error</a></li>
-                    <li><a class='nav-link' href='login.php'><i class="icofont-logout"></i>logout</a></li>
+                    <li><a class='nav-link' href='login.php'><i class="icofont-logout"></i>logout</a></li> -->
+                        <li>
+                        <a class="nav-link" href="login-page"><i class="icofont-contacts"></i>Login</a>
+                    </li>
                 </ul>
                 <div class="nav-info-group">
                     <div class="nav-info">
