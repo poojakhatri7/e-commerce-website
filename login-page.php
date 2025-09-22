@@ -1,3 +1,33 @@
+<?php
+session_start();
+include 'db_connection.php';
+if (isset($_POST["submit"])) {
+    $email = $_POST["email"];
+    $password = $_POST["password"];
+
+    // 1. Check admin table
+    $admin_result = mysqli_query($conn, "SELECT * FROM `admin_login_details` WHERE email = '$email'");
+    if (mysqli_num_rows($admin_result) > 0) {
+        $admin = mysqli_fetch_assoc($admin_result);
+        if ($password == $admin["password"]) {
+            $_SESSION["login"] = true;
+            $_SESSION["id"] = $admin["id"];
+            $_SESSION["name"] = $admin["name"];
+            $_SESSION["mobile"] = $admin["mobile"];
+            $_SESSION["email"] = $admin["email"];
+            $_SESSION["address"] = $admin["address"];
+            $_SESSION["gst_number"] = $admin["gst_number"];
+            $_SESSION["user_role"] = (int)$admin["role"];
+
+            echo "<script> window.location.href = 'admin2'; </script>";
+            exit();
+        } else {
+            echo "<script> alert('Wrong password');  window.location.href = 'login-page'; </script>";
+            exit();
+        }
+    }
+}
+?>
 <!DOCTYPE html>
 <html lang="en">
 
@@ -37,18 +67,15 @@
                         <form method="POST" class="register-form" id="login-form">
                             <div class="form-group">
                                 <label for="your_name"><i class="fa fa-user"></i></label>
-                                <input type="text" name="your_name" id="your_name" placeholder="Your Name"/>
+                                <input type="email" name="email" id="your_name" placeholder="Enter your email" required/>
                             </div>
                             <div class="form-group">
                                 <label for="your_pass"><i class="fa fa-lock"></i></label>
-                                <input type="password" name="your_pass" id="your_pass" placeholder="Password"/>
+                                <input type="password" name="password" id="your_pass" placeholder="Enter your Password" required/>
                             </div>
-                            <div class="form-group">
-                                <input type="checkbox" name="remember-me" id="remember-me" class="agree-term" />
-                                <label for="remember-me" class="label-agree-term"><span><span></span></span>Remember me</label>
-                            </div>
+                         
                             <div class="form-group form-button">
-                                <input type="submit" name="signin" id="signin" class="form-submit" value="Log in"/>
+                                <input type="submit" name="submit" id="signin" class="form-submit" value="Log in"/>
                             </div>
                         </form>
                         <!-- <div class="social-login">

@@ -259,7 +259,6 @@
     </div>
   </a>
 </div>
-
 </ul>
                     
         <li class="nav-item">

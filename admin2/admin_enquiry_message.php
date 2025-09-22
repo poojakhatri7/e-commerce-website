@@ -1,7 +1,9 @@
-<?php include 'db_connection.php'; ?>
-<?php include 'header.php'; ?>
-<?php include 'sidebar.php'; ?>
-<?php include 'top_navbar.php'; ?>
+<?php 
+include 'db_connection.php'; 
+include 'header.php'; 
+include 'sidebar.php'; 
+include 'top_navbar.php'; 
+?>
 <div class="content">
      
   <h2 class="mb-4">Enquiry Messages</h2>

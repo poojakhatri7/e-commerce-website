@@ -344,6 +344,7 @@ text-decoration: none;
     margin-bottom: 0px; }
 
 input {
+  font-size: 18px;
   width: 100%;
   display: block;
   border: none;
