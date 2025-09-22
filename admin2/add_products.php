@@ -52,7 +52,8 @@ $sql = "INSERT INTO all_products ( product, description ,c_id, s_id , price, dis
           <div class="row g-5">
              
             <div class="col-12 col-xl-8">
-              <h4 class="mb-3">Product Title</h4><input class="form-control mb-5" type="text" name="product_title" placeholder="Write title here..."  required>
+              <h4 class="mb-3">Product Title</h4>
+              <input class="form-control mb-5" type="text" name="product_title" placeholder="Write title here..."  required>
               <div class="mb-6">
                 <h4 class="mb-3"> Product Description</h4>
                 <textarea  class="form-control mb-5" name="product_description" data-tinymce='{"height":"15rem","placeholder":"Write a description here..."}' required></textarea>
@@ -66,7 +67,6 @@ $sql = "INSERT INTO all_products ( product, description ,c_id, s_id , price, dis
                   <div class="border border-translucent bg-body-emphasis rounded-3 d-flex flex-center position-relative me-2 mb-2" style="height:80px;width:80px;">
                     <img class="dz-image" src="assets/img/products/23.png" alt="..." data-dz-thumbnail="data-dz-thumbnail" /><a class="dz-remove text-body-quaternary" href="#!" data-dz-remove="data-dz-remove"><span data-feather="x"></span></a></div>
                 </div>
-               
               </div>
               <h4 class="mb-3">Inventory</h4>
               <div class="row g-0 border-top border-bottom">
